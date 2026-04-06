@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wayback</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar-container navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/Logo.png" alt="Logo" class="logo">
+                </a>
+                <button class="navbar-toggler toggle-btn" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarText">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0 navbar-list">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pricing-and-order-form.html">Pricing & Order Form</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="examples.html">Examples</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="order-status.html">Order Status</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" aria-expanded="false">
+                                Support
+                                <i class="fas fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu navbar-dropdown">
+                                <li><a class="dropdown-item" href="faqs.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="video-guide.html">Video Guide</a></li>
+                                <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" aria-expanded="false">
+                                Free Tools
+                                <i class="fas fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu navbar-dropdown">
+                                <li><a class="dropdown-item" href="Htaccess-redirects.html">Htaccess Redirects
+                                        Generator</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <button class="button">
+                        Contact Us
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+    <section id="hero-section" class="spacer-top container">
+        <div class="row">
+            <div class="col-sm-12 col-md-12 col-lg-6 hero-description">
+                <h1>Welcome to the wayback downloader</h1>
+                <p>Where you can download complete working websites from the <a
+                        href="https://archive.org/web/web.php">Internet Archive Wayback Machine</a>, Save
+                    hours of time by not having to download each page individually not to mention all the hundreds of
+                    images some sites have which would be an impossible task!</p>
+                <div class="hero-buttons">
+                    <button class="button">Order Now</button>
+                    <button class="button">View Pricing</button>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-12 col-lg-6 image-section">
+                <img src="assets/hero-wayback.png" alt="hero image" class="hero-image">
+            </div>
+        </div>
+    </section>
+    <!-- Demo Section -->
+    <section class="spacer-top demo-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 col-sm-12 demo-list">
+                    <ul class="list-wrapper">
+                        <li>
+                            <i class="fa-regular fa-circle-check"></i>
+                            Recover old websites within <span>minutes</span>
+
+                        </li>
+                        <li>
+                            <i class="fa-regular fa-circle-check"></i>
+                            <span>HTML-to-WordPress</span> integration
+
+                        </li>
+                        <li>
+                            <i class="fa-regular fa-circle-check"></i>
+                            Bulk plans for <span>SEO'er building PBNs</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 col-md-12 col-sm-12">
+                    <div class="demo-downloader">
+                        <h3>Wayback Downloader Free Demo</h3>
+                        <form>
+                            <div class="input-container">
+                                <label for="url">Active URL</label>
+                                <input placeholder="http://www.example.com/">
+                            </div>
+                            <div class="input-container">
+                                <label for="email" class="form-label">Email</label>
+                                <div class="email-input">
+                                    <input placeholder="email@example.com (for file delivery)">
+                                    <button type="submit" class="button">Start Scraping</button>
+                                </div>
+                            </div>
+                        </form>
+                        <div class="limit">
+                            <p>The free version has a 4 page limit</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="row cards-block">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="demo-card">
+                        <div class="blue-semicircle"></div>
+                        <div class="red-semicircle"></div>
+                        <img src="assets/demo-card-1.png" alt="">
+                        <div class="demo-card-meta">
+                            <h4>Wayback Downloader</h4>
+                            <p>Our main service. Download a website from the Wayback Machine.</p>
+                        </div>
+                        <button class="button">Order Now</button>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="demo-card">
+                        <div class="blue-semicircle"></div>
+                        <div class="red-semicircle"></div>
+                        <img src="assets/demo-card-2.png" alt="">
+                        <div class="demo-card-meta">
+                            <h4>Live Website Downloader</h4>
+                            <p>Download all files from any website.</p>
+                        </div>
+                        <button class="button">Try Free Demo</button>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="demo-card">
+                        <div class="blue-semicircle"></div>
+                        <div class="red-semicircle"></div>
+                        <img src="assets/demo-card-3.png" alt="">
+                        <div class="demo-card-meta">
+                            <h4>Wordpress Conversion</h4>
+                            <p>Integrate a downloaded site into WordPress. Also works with the Live Website Downloader.
+                            </p>
+                        </div>
+                        <button class="button">Default Version</button>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="demo-card">
+                        <div class="blue-semicircle"></div>
+                        <div class="red-semicircle"></div>
+                        <img src="assets/demo-card-4.png" alt="">
+                        <div class="demo-card-meta">
+                            <h4>Bulk Subscription</h4>
+                            <p>A cost-effective solution for SEO'ers with specific PBN features.</p>
+                        </div>
+                        <button class="button">See Features</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Announcement Section -->
+    <section class="container spacer-top announcement-section">
+        <div class="public-message">
+            <p>
+                Existing website downloading software does not work for the Internet Archive as the URL structure is not
+                the same as a typical website. Hence the need to build this application for ourselves and we have now
+                opened it to the public. Some software may work but there will still be manual work involved fixing
+                links and images for all pages on the site, our service builds the whole website so there is no manual
+                work involved you will have a complete working website.
+            </p>
+        </div>
+        <div class="row spacer-top">
+            <div class="col-lg-6 col-md-12 col-sm-12 announcement-image">
+                <!-- <div class="announcement-circle"></div> -->
+                <img src="assets/Announcement-section.png" alt="Wayback website opened on a laptop"
+                    class="announcement-main">
+            </div>
+            <div class="col-lg-6 col-md-12 col-sm-12">
+                <h2>Yes, we are still operating! (posted 12th june 2024)</h2>
+                <h3>Each website we provide for you includes</h3>
+                <ul class="list-wrapper">
+                    <li>
+                        <i class="fa-regular fa-circle-check"></i>
+                        10 levels deep of pages that is the Home page (1st level), pages linked from the homepage (2nd
+                        level) and then pages link from those 2nd level and so on.
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-circle-check"></i>
+                        All internal pages correctly linked to each other.
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-circle-check"></i>
+                        CSS, images, flash, javascript, videos, pdf's (andother documents) files included.
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-circle-check"></i>
+                        All the original URLs so that you don't lose valuable page rank.
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-circle-check"></i>
+                        An optional WordPress Integration so you can easily create new pages.
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+        <div class="spacer-top public-notice">
+            <p>
+                <span>Note:</span> We download whatever appears on the Wayback Machine Downloaders from the Wayback URL
+                you provide
+                us, (you don't just give us the website address) so if the site layout looks out of place then it will
+                look out of place when you order from us. So choose the correct Wayback URL that contains the particular
+                version of the site you want. Our order form will not allow you just to submit the domain of the site
+                you want, you will provide us the Wayback URL.
+            </p>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section class="container spacer-top services-section">
+        <div class="row">
+            <div class="col-lg-6 col-md-12 col-sm-12 services-description">
+                <h2>14 Years of excellent service</h2>
+                <div class="row services-counter">
+                    <div class="col-6 counter-container">
+                        <span class="countdown-content">30000</span>
+                        <p>WordPress Websites Integrations</p>
+                    </div>
+                    <div class="col-6 counter-container">
+                        <span class="countdown-content">24000</span>
+                        <p>HTML Restorations</p>
+                    </div>
+                    <div class="col-6 counter-container">
+                        <span class="countdown-content">36000</span>
+                        <p>E-commerce Websites Resorations</p>
+                    </div>
+                    <div class="col-6 counter-container">
+                        <span class="countdown-content">8000</span>
+                        <p>Restore sites in Elemonter</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12 col-sm-12 services-image">
+                <img src="assets/services.png" alt="Services">
+            </div>
+        </div>
+    </section>
+    <!-- Examples Section -->
+    <section class="container spacer-top examples-section">
+        <h2>Popular Example</h2>
+        <p>Check out our <a href="https://waybackdownloaders.com/examples/">examples page</a> of sites completely
+            downloaded using our service.</p>
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12 examples-section-content">
+                <h3>WordPress integration</h3>
+                <div class="example-card">
+                    <img src="assets/wordpress-1.png" alt="WordPress integration site">
+                    <div class="example-card-links">
+                        <a href="http://web.archive.org/web/20160331232726/http://www.cdfabrication.com.au/">Active
+                            Site</a>
+                        <a href="http://www.cdfabrication.com.au/">Reconstructed Site</a>
+                    </div>
+                </div>
+                <div class="example-card">
+                    <img src="assets/wordpress-2.png" alt="WordPress integration site">
+                    <div class="example-card-links">
+                        <a href="http://web.archive.org/web/20141217160418/http://jsgollogley.ie/">Active Site</a>
+                        <a href="http://jsgollogley.ie/">Reconstructed Site</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 examples-section-content">
+                <h3>HTML</h3>
+                <div class="example-card">
+                    <img src="assets/html-1.png" alt="HTML site">
+                    <div class="example-card-links">
+                        <a href="https://web.archive.org/web/20161009042237/http://mtbev.org/">Active Site</a>
+                        <a href="http://mtbev.org/">Reconstructed Site</a>
+                    </div>
+                </div>
+                <div class="example-card">
+                    <img src="assets/html-2.png" alt="HTML site">
+                    <div class="example-card-links">
+                        <a href="https://web.archive.org/web/20160110031748/http://primefindings.com/">Active Site</a>
+                        <a href="http://primefindings.com/">Reconstructed Site</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Order Info Section -->
+    <section class="container spacer-top order-info">
+        <div class="row">
+            <div class="col-lg-6 col-md-12 col-sm-12 order-info-image">
+                <img src="assets/order-info.png" alt="Order Info">
+            </div>
+            <div class="col-lg-6 col-md-12 col-sm-12 order-info-description">
+                <h2>How Long Does it Take To Receive My Order?</h2>
+                <p>Turn around time to recover a single site is usually about 1 hour depending on the number of orders.
+                    We have in queue and how large your site(s) are, larger sites can take a few hours to download. Your
+                    order will be emailed to you with a download link on completion.</p>
+                <ul class="list-wrapper">
+                    <li>
+                        <i class="fa-regular fa-circle-check"></i>
+                        <div>
+                            Check out our <span class="highlight">examples page</span> of sites completely downloaded
+                            using our service.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-circle-check"></i>
+                        <div>
+                            Read our <span class="highlight">pricing page</span> for packages and order forms and check
+                            our <span class="highlight">FAQ</span> before contacting us.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-circle-check"></i>
+                        <div>
+                            Recover a lost website within hours!
+                        </div>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </section>
+    <!-- Order Now Section -->
+    <section class="spacer-top order-now-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-8 col-sm-12">
+                    <div class="order-now-description">
+                        <h2>Want to restore your website?</h2>
+                        <p>Hire a dedicated developer for your next project and experience top-tier expertise.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-4 col-sm-12 order-button">
+                    <button class="button">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <a href="index.html">
+                        <img src="assets/logo.png" alt="company's logo" class="logo">
+                    </a>
+                    <p>Lorem ipsum dolor sit amet sed arcu consectetur. Urna dui condimentum arcu vel curabitur. Elit
+                        morbi sed vel
+                        pellentesqu.</p>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-angle-right"></i><a href="">HTML Restoration</a></li>
+                        <li><i class="fa-solid fa-angle-right"></i><a href="">WordPress Integration</a></li>
+                        <li><i class="fa-solid fa-angle-right"></i><a href="">E- Commerce Restoration</a></li>
+                        <li><i class="fa-solid fa-angle-right"></i><a href="">Elementor Integration</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h4>Let's Talk</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-phone"></i>+1 (222) 333-9990</li>
+                        <li><i class="fa-solid fa-envelope"></i>support@waybackdownloaders.com</li>
+                        <li><i class="fa-solid fa-location-dot"></i>Faucibus aliquet nulla.</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h4>Order Status</h4>
+                    <p>Enter email that used for order:</p>
+                    <form class="form-group">
+                        <input type="email" aria-label="Email" required>
+                        <button class="button" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>Privacy policy</p>
+            <p>&copy; Copyright 2024 - Wayback Downloaders</p>
+            <p>Support</p>
+        </div>
+    </footer>
+     <!-- Scroll Up Button -->
+     <button class="btn" id="scrollup-btn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

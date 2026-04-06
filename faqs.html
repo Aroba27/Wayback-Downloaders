@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar-container navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/Logo.png" alt="Logo" class="logo">
+                </a>
+                <button class="navbar-toggler toggle-btn" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarText">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0 navbar-list">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pricing-and-order-form.html">Pricing & Order Form</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="examples.html">Examples</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="order-status.html">Order Status</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" aria-expanded="false">
+                                Support
+                                <i class="fas fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu navbar-dropdown">
+                                <li><a class="dropdown-item" href="faqs.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="video-guide.html">Video Guide</a></li>
+                                <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" aria-expanded="false">
+                                Free Tools
+                                <i class="fas fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu navbar-dropdown">
+                                <li><a class="dropdown-item" href="Htaccess-redirects.html">Htaccess Redirects Generator</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <button class="button">
+                        Contact Us
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Title Section -->
+    <section class="title-section">
+        <h1>FAQs</h1>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">FAQs</li>
+            </ol>
+        </nav>
+    </section>
+    <!-- FAQs Section -->
+    <section class="faqs-section container spacer-top">
+        <div class="search-wrapper">
+            <input type="text" placeholder="Search FAQs">
+            <button class="button"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="accordion accordion-container" id="faqsAccordion">
+            <h2>General (4)</h2>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Do you refund?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p> If we couldn’t recreate the site as it shows on the Wayback URL you provided then yes we can
+                            refund.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        How long until I receive my order?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p>Once your order is completed you will be sent a link to download the zip file of your site(s)
+                            . Turn around time is usually less than a day but can be longer depending on how big your
+                            site is and how many other orders we have at the time.</p>
+                        <p>If you haven’t received the order download email then please use our <a
+                                href="order-status.html">Order Status</a> page.</p>
+                        <p><strong>Be sure to check your junk mail before contacting us as we send you a download link
+                                in the email so some emails get flagged as spam unfortunately. </strong></p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Do you download all files types?
+                     <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p>Yes we try to get as many files as possible that we find that are linked to within the html.
+                            We get PDF, Flash (SWF), Javascript, CSS files etc.
+                            Just let us know if Wayback has a file that wasn’t downloaded in your order.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        Where’s my order?
+                     <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p>If you haven’t received the order download email then please use our Order Status page.</p>
+                    </div>
+                </div>
+            </div>
+            <h2>Wordpress Integration (1)</h2>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                        How does WordPress Integration work?
+                     <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p>For an extra fee of $30 per site (on top of the Wayback scan fee) we will integrate your site
+                            with WordPress. What this means is that we will import all the existing pages into WordPress
+                            so the content is editable in the Pages or Posts section.</p>
+                        <p>As well as this we will create the WordPress theme from the site’s existing design so that
+                            new pages or posts that you create will look like the rest of the site.</p>
+                        <p>All the original links on the site will be kept in tact and will link to the editable
+                            WordPress pages.</p>
+                    </div>
+                </div>
+            </div>
+            <h2>Installing Sites (5)</h2>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                        The layout of my site is not correct
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p> If the layout of the site is not correct after you have uploaded all of the files to your
+                            site and it shows correctly on the Wayback Machine then please contact us.
+                        </p>
+
+                        <p> Your site must be installed in the root domain, not in a subfolder otherwise images and css
+                            will not be displayed correctly. We are currently working on solution for this for those
+                            that need their site installed in a subfolder
+                        </p>
+
+                        <p> Otherwise if the layout is funny on Wayback then it’s not something we can fix, it means
+                            that Wayback has probably not stored the css files of the site or there are some other
+                            important files missing.
+                        </p>
+
+                        <p> You can always try find other versions of the site on Wayback Machine as some versions are
+                            more complete than others.
+                        </p>
+
+                        <p> You should find a complete version of the website before ordering from us.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                        There are missing images or flash files?
+                     <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseSeven" class="accordion-collapse collapse" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p>We can only get what the Wayback machine provides if it doesn’t show on Wayback then we
+                            cannot get those files.</p>
+                        <p>If you see the image is showing on Wayback but not on the site we have provided you then
+                            just contact us so we can fix this for you.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                        My Site Doesn’t Work On My Local Machine
+                     <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseEight" class="accordion-collapse collapse" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p>If you are trying to open up your site on your local machine by opening the index.html then
+                            it will display the html but the layout will be jumbled and the images missing this is
+                            because the paths to the css and images are absolute so the site will only display correctly
+                            on a web server.</p>
+
+                        <p>We have to use absolute paths in the html because some websites have URLs with multiple
+                            levels in them eg <a href="http://site.com/folder1/folder2/the-page">http://site.com/folder1/folder2/the-page</a>  so the css and images will not
+                            work otherwise.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseNine" aria-expanded="false" aria-controls="collapseNine">
+                        How Do I Install the Site?
+                     <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseNine" class="accordion-collapse collapse" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p>To install the site just unzip the files and upload it to your web host. Go to your site in
+                            your browser and the site should display immediately once all files are uploaded.</p>
+
+                        <p>If your ordered WordPress integration then you will be shown the WordPress installation
+                            process that you will need to go through. You will need to create the database and username
+                            and password in Cpanel first like a standard WordPress installation does.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
+                        My inner pages are not showing?
+                     <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </h3>
+                <div id="collapseTen" class="accordion-collapse collapse" data-bs-parent="#faqsAccordion">
+                    <div class="accordion-body">
+                        <p>Please make sure you upload the .htaccess file in the zip provided to the root of your
+                            website. Sometimes this file will be hidden on windows when you unzip and upload the files
+                            individually so you need to make sure you can view all hidden files in the folder others
+                            wise you may miss uploading it.</p>
+
+                        <p>Alternatively you can upload the zip we provided and unzip it in cpanel file manager on your
+                            web host, this will ensure all files have been uploaded and are in the correct folder
+                            structure.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- Footer -->
+     <footer class="spacer-top">
+        <div class="container footer-content">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <a href="index.html">
+                        <img src="assets/logo.png" alt="company's logo" class="logo">
+                    </a>
+                    <p>Lorem ipsum dolor sit amet sed arcu consectetur. Urna dui condimentum arcu vel curabitur. Elit morbi sed vel
+                        pellentesqu.</p>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-angle-right"></i><a href="">HTML Restoration</a></li>
+                        <li><i class="fa-solid fa-angle-right"></i><a href="">WordPress Integration</a></li>
+                        <li><i class="fa-solid fa-angle-right"></i><a href="">E- Commerce Restoration</a></li>
+                        <li><i class="fa-solid fa-angle-right"></i><a href="">Elementor Integration</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h4>Let's Talk</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-phone"></i>+1 (222) 333-9990</li>
+                        <li><i class="fa-solid fa-envelope"></i>support@waybackdownloaders.com</li>
+                        <li><i class="fa-solid fa-location-dot"></i>Faucibus aliquet nulla.</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h4>Order Status</h4>
+                    <p>Enter email that used for order:</p>
+                    <form class="form-group">
+                        <input type="email" aria-label="Email" required>
+                        <button class="button" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>Privacy policy</p>
+            <p>&copy; Copyright 2024 - Wayback Downloaders</p>
+            <p>Support</p>
+        </div>
+    </footer> 
+     <!-- Scroll Up Button -->
+     <button class="btn" id="scrollup-btn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
